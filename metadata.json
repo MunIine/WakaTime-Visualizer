@@ -1,0 +1,5 @@
+{
+  "name": "WakaTime Visualizer",
+  "description": "A dashboard to visualize your WakaTime daily totals JSON data with interactive charts and statistics.",
+  "requestFramePermissions": []
+}
